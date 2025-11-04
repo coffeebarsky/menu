@@ -1,0 +1,174 @@
+ * {
+     margin: 0;
+     padding: 0;
+     box-sizing: border-box;
+     font-family: 'Poppins', sans-serif;
+ }
+
+ body {
+     height: auto;
+     width: 100%;
+     background: #000;
+     display: flex;
+     justify-content: center;
+     align-items: center;
+ }
+
+ .container {
+     position: relative;
+     width: 100%;
+     max-width: 380px;
+     height: 100vh;
+     border-radius: 30px;
+     overflow: hidden;
+     box-shadow: 0 8px 25px rgba(0, 0, 0, 0.6);
+     color: white;
+     display: flex;
+     flex-direction: column;
+     background-image: url('../images/pozadina.jpg');
+     background-repeat: no-repeat;
+     background-position: top center;
+     background-size: cover;
+     transform: translateZ(0);
+ }
+
+ .container::before {
+     content: "";
+     position: absolute;
+     inset: 0;
+     background: rgba(0, 0, 0, 0.3);
+     z-index: 0;
+ }
+
+ .coffee-beans {
+     position: relative;
+     z-index: 1;
+     height: 28%;
+     background-size: cover;
+ }
+
+ .content {
+     position: relative;
+     z-index: 1;
+     text-align: center;
+     padding: 20px;
+     display: flex;
+     flex-direction: column;
+     flex-grow: 1;
+     justify-content: flex-start;
+     overflow-y: auto;
+ }
+
+ .logo {
+     display: flex;
+     flex-direction: column;
+     align-items: center;
+     margin-top: 120px;
+ }
+
+ .logo img {
+     width: 200px;
+     height: auto;
+     border-radius: 50%;
+     object-fit: cover;
+     box-shadow: 0 0 8px rgba(0, 0, 0, 0.5);
+ }
+
+ .logo p {
+     font-size: 14px;
+     color: white;
+     letter-spacing: 1.5px;
+     margin-top: 5px;
+ }
+
+ h2 {
+     font-size: 22px;
+     margin-top: 40px;
+     letter-spacing: 1.5px;
+ }
+
+ .description {
+     font-size: 14px;
+     color: #c5c5c5;
+     line-height: 1.5;
+     max-width: 260px;
+     margin: 0 auto;
+     letter-spacing: 1.3px;
+ }
+
+ .button-group {
+     display: flex;
+     justify-content: space-between;
+     align-items: center;
+     gap: 5px;
+     margin-top: auto;
+ }
+
+ .btn {
+     background-color: #d1a36f;
+     border: none;
+     border-radius: 25px;
+     padding: 12px 25px;
+     font-size: 14px;
+     font-weight: bold;
+     color: #111;
+     cursor: pointer;
+     transition: 0.3s;
+     white-space: nowrap;
+ }
+
+ .btn:hover {
+     background-color: #b7854f;
+ }
+
+ .btn.small {
+     background-color: #ffffffcc;
+     color: #111;
+     padding: 10px 15px;
+     font-size: 12px;
+ }
+
+ .btn.small:hover {
+     background-color: #ffffff;
+ }
+
+ @media (max-width: 480px) {
+     .container {
+         border-radius: 0;
+         max-width: 100%;
+     }
+
+     .logo {
+         margin-top: 60px;
+     }
+
+     .logo img {
+         width: 160px;
+     }
+
+     h2 {
+         font-size: 20px;
+         margin-top: 30px;
+     }
+
+     .description {
+         font-size: 13px;
+     }
+
+     .button-group {
+         margin-top: auto;
+         margin-bottom: 120px;
+     }
+
+     .btn {
+         font-size: 13px;
+         width: 3500px;
+         padding: 10px 17px;
+     }
+
+     .btn.small {
+         font-size: 11px;
+         padding: 10px 17px;
+         width: 50px;
+     }
+ }

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+  <link rel="stylesheet" href="styles/categories.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Beverage Categories</title>
+</head>
+
+<body>
+  <div class="top-bar">
+    <div class="page-title"></div>
+    <a href="index.html" class="home-icon" title="Go Home">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+        <path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z" />
+      </svg>
+    </a>
+  </div>
+
+  <div class="search-bar">
+    <input type="text" id="searchInput" placeholder="" />
+    <button class="filter-btn" title="Search">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+        <circle cx="11" cy="11" r="8"></circle>
+        <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+      </svg>
+    </button>
+  </div>
+
+  <div class="app">
+    <div class="category-list" id="categoryList"></div>
+
+    <nav class="bottom-nav">
+      <div class="down">
+        <div class="footer-left">
+          <i class="fa-brands fa-instagram"></i>
+          <a href="https://www.instagram.com/_skycoffeebar_/" target="_blank">
+            _skycoffeebar_
+          </a>
+        </div>
+        <div class="footer-right-container">
+          <div class="footer-right">
+            <i class="fa-solid fa-location-dot"></i>
+            <span></span>
+          </div>
+          <div class="footer-bottom">
+            <a href="https://www.google.com/maps/place/Sky+coffee+bar/data=!4m2!3m1!1s0x0:0x1c85dc30cc094193?sa=X&ved=1t:2428&ictx=111"
+              target="_blank" class="map-link"></a>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </div>
+
+  <script src="script/categories.js"></script>
+
+</body>
+</html>

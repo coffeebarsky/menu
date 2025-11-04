@@ -1,0 +1,667 @@
+{
+    "categories": {
+        "water": {
+            "en": "Water",
+            "mk": "Вода"
+        },
+        "hotDrinks": {
+            "en": "Hot Drinks",
+            "mk": "Топли пијалоци"
+        },
+        "coldDrinks": {
+            "en": "Cold Drinks",
+            "mk": "Ладни пијалоци"
+        },
+        "nonAlcoholic": {
+            "en": "Non-Alcoholic Drinks",
+            "mk": "Безалкохолни"
+        },
+        "beer": {
+            "en": "Beer",
+            "mk": "Пиво"
+        },
+        "alcohol": {
+            "en": "Alcohol",
+            "mk": "Алкохол"
+        }
+    },
+    "water": [
+        {
+            "name": {
+                "en": "Rosa",
+                "mk": "Роса"
+            },
+            "price": {
+                "en": "60 den",
+                "mk": "60 ден"
+            },
+            "img": "images/rosa.jpg"
+        },
+        {
+            "name": {
+                "en": "Rosa Sparkling",
+                "mk": "Роса Газирана"
+            },
+            "price": {
+                "en": "60 den",
+                "mk": "60 ден"
+            },
+            "img": "images/rosaG.jpg"
+        },
+        {
+            "name": {
+                "en": "Jana ",
+                "mk": "Јана "
+            },
+            "price": {
+                "en": "70 den",
+                "mk": "70 ден"
+            },
+            "img": "images/janavoda.jpg"
+        },
+        {
+            "name": {
+                "en": "Gala Sparkling",
+                "mk": "Гала газирана "
+            },
+            "price": {
+                "en": "50 den",
+                "mk": "50 ден"
+            },
+            "img": "images/gala.jpg"
+        }
+    ],
+    "hotDrinks": [
+        {
+            "name": {
+                "en": "Espresso",
+                "mk": "Еспресо"
+            },
+            "price": {
+                "en": "70 den",
+                "mk": "70 ден"
+            },
+            "img": "images/espreso.jpg"
+        },
+        {
+            "name": {
+                "en": "Double Espresso",
+                "mk": "Дупло Еспресо"
+            },
+            "price": {
+                "en": "130 den",
+                "mk": "130 ден"
+            },
+            "img": "images/duplo.jpg"
+        },
+        {
+            "name": {
+                "en": "Macchiato",
+                "mk": "Макијато"
+            },
+            "price": {
+                "en": "80 den",
+                "mk": "80 ден"
+            },
+            "img": "images/makijato.jpg"
+        },
+        {
+            "name": {
+                "en": "Latte",
+                "mk": "Лате"
+            },
+            "price": {
+                "en": "90 den",
+                "mk": "90 ден"
+            },
+            "img": "images/toplolate.jpg"
+        },
+        {
+            "name": {
+                "en": "Flavored Latte",
+                "mk": "Лате со вкус"
+            },
+            "price": {
+                "en": "110 den",
+                "mk": "110 ден"
+            },
+            "img": "images/toplolatevkus.jpg"
+        },
+        {
+            "name": {
+                "en": "Nescafe",
+                "mk": "Нескафе"
+            },
+            "price": {
+                "en": "90 den",
+                "mk": "90 ден"
+            },
+            "img": "images/topolnes.png"
+        },
+        {
+            "name": {
+                "en": "Tea",
+                "mk": "Чај"
+            },
+            "price": {
+                "en": "60 den",
+                "mk": "60 ден"
+            },
+            "img": "images/caj.jpg"
+        },
+        {
+            "name": {
+                "en": "Hot Chocolate",
+                "mk": "Топло чоколадо"
+            },
+            "price": {
+                "en": "90 den",
+                "mk": "90 ден"
+            },
+            "img": "images/tp.jpg"
+        },
+        {
+            "name": {
+                "en": "Hot Chocolate With Plazma",
+                "mk": "Топло чоколадо со плазма"
+            },
+            "price": {
+                "en": "110 den",
+                "mk": "110 ден"
+            },
+            "img": "images/tplazma.png"
+        }
+    ],
+    "coldDrinks": [
+        {
+            "name": {
+                "en": "Cold Espresso",
+                "mk": "Ладно Еспресо"
+            },
+            "price": {
+                "en": "70 den",
+                "mk": "70 ден"
+            },
+            "img": "images/ladnoespreso.jpg"
+        },
+        {
+            "name": {
+                "en": "Freddo Espresso",
+                "mk": "Фредо Еспресо"
+            },
+            "price": {
+                "en": "90 den",
+                "mk": "90 ден"
+            },
+            "img": "images/fredoespreso.jpg"
+        },
+        {
+            "name": {
+                "en": "Cold Macchiato",
+                "mk": "Ладно Макијато"
+            },
+            "price": {
+                "en": "80 den",
+                "mk": "80 ден"
+            },
+            "img": "images/ladnomakijato.jpg"
+        },
+        {
+            "name": {
+                "en": "Nescafe",
+                "mk": "Нескафе"
+            },
+            "price": {
+                "en": "90 den",
+                "mk": "90 ден"
+            },
+            "img": "images/nes.jpg"
+        },
+        {
+            "name": {
+                "en": "Cold Latte",
+                "mk": "Ладно Лате"
+            },
+            "price": {
+                "en": "90 den",
+                "mk": "90 ден"
+            },
+            "img": "images/late.jpg"
+        },
+        {
+            "name": {
+                "en": "Cold Flavored Latte",
+                "mk": "Ладно Лате со вкус"
+            },
+            "price": {
+                "en": "110 den",
+                "mk": "110 ден"
+            },
+            "img": "images/latevkus.jpg"
+        }
+    ],
+    "nonAlcoholic": [
+        {
+            "name": {
+                "en": "Coca Cola",
+                "mk": "Кока Кола"
+            },
+            "price": {
+                "en": "80 den",
+                "mk": "80 ден"
+            },
+            "img": "images/cocacola.jpg"
+        },
+        {
+            "name": {
+                "en": "Coca Cola Zero",
+                "mk": "Кока Кола Зеро"
+            },
+            "price": {
+                "en": "80 den",
+                "mk": "80 ден"
+            },
+            "img": "images/zero.jpg"
+        },
+        {
+            "name": {
+                "en": "Fanta",
+                "mk": "Фанта"
+            },
+            "price": {
+                "en": "80 den",
+                "mk": "80 ден"
+            },
+            "img": "images/fanta.jpg"
+        },
+        {
+            "name": {
+                "en": "Sprite",
+                "mk": "Спрајт"
+            },
+            "price": {
+                "en": "80 den",
+                "mk": "80 ден"
+            },
+            "img": "images/sprite.jpg"
+        },
+        {
+            "name": {
+                "en": "Cockta",
+                "mk": "Кокта"
+            },
+            "price": {
+                "en": "80 den",
+                "mk": "80 ден"
+            },
+            "img": "images/kokta.jpg"
+        },
+        {
+            "name": {
+                "en": "Schweppes Bitter Lemon",
+                "mk": "Швепс"
+            },
+            "price": {
+                "en": "80 den",
+                "mk": "80 ден"
+            },
+            "img": "images/sveps.jpg"
+        },
+        {
+            "name": {
+                "en": "Jana Ice Tea",
+                "mk": "Леден чај Јана"
+            },
+            "price": {
+                "en": "100 den",
+                "mk": "100 ден"
+            },
+            "img": "images/jana.png"
+        },
+        {
+            "name": {
+                "en": "Next Joy",
+                "mk": "Џус"
+            },
+            "price": {
+                "en": "90 den",
+                "mk": "90 ден"
+            },
+            "img": "images/joy.jpg"
+        },
+        {
+            "name": {
+                "en": "Cedevita",
+                "mk": "Цедевита"
+            },
+            "price": {
+                "en": "80 den",
+                "mk": "80 ден"
+            },
+            "img": "images/cedevita.jpg"
+        },
+        {
+            "name": {
+                "en": "Soda Mojito",
+                "mk": "Сода Мохито"
+            },
+            "price": {
+                "en": "90 den",
+                "mk": "90 ден"
+            },
+            "img": "images/sodam.jpg"
+        },
+        {
+            "name": {
+                "en": "Soda Lemon",
+                "mk": "Сода Лимон"
+            },
+            "price": {
+                "en": "90 den",
+                "mk": "90 ден"
+            },
+            "img": "images/sodal.jpg"
+        },
+        {
+            "name": {
+                "en": "Soda Orange",
+                "mk": "Сода Портокал"
+            },
+            "price": {
+                "en": "90 den",
+                "mk": "90 ден"
+            },
+            "img": "images/sodap.png"
+        },
+        {
+            "name": {
+                "en": "Orangina",
+                "mk": "Orangina"
+            },
+            "price": {
+                "en": "100 den",
+                "mk": "100 ден"
+            },
+            "img": "images/ocrvena.jpg"
+        },
+        {
+            "name": {
+                "en": "Orangina Orange",
+                "mk": "Orangina портокал"
+            },
+            "price": {
+                "en": "100 den",
+                "mk": "100 ден"
+            },
+            "img": "images/opor.jpg"
+        },
+        {
+            "name": {
+                "en": "Monin Lemonade",
+                "mk": "Monin Лимонада"
+            },
+            "price": {
+                "en": "100 den",
+                "mk": "100 ден"
+            },
+            "img": "images/monin.jpg"
+        }
+    ],
+    "beer": [
+        {
+            "name": {
+                "en": "Skopsko 0.33l",
+                "mk": "Скопско 0.33л"
+            },
+            "price": {
+                "en": "90 den",
+                "mk": "90 ден"
+            },
+            "img": "images/skopsko.jpg"
+        },
+        {
+            "name": {
+                "en": "Skopsko Smooth 0.33l",
+                "mk": "Скопско Смут 0.33л"
+            },
+            "price": {
+                "en": "90 den",
+                "mk": "90 ден"
+            },
+            "img": "images/smut.jpg"
+        },
+        {
+            "name": {
+                "en": "Heineken 0.25l",
+                "mk": "Heineken 0.25л"
+            },
+            "price": {
+                "en": "110 den",
+                "mk": "110 ден"
+            },
+            "img": "images/h.png"
+        },
+        {
+            "name": {
+                "en": "Mythos 0.33l",
+                "mk": "Mythos 0.33л"
+            },
+            "price": {
+                "en": "130 den",
+                "mk": "130 ден"
+            },
+            "img": "images/mytos.jpg"
+        },
+        {
+            "name": {
+                "en": "Mythos Ice 0.33l",
+                "mk": "Mythos Ice 0.33л"
+            },
+            "price": {
+                "en": "140 den",
+                "mk": "140 ден"
+            },
+            "img": "images/ice.jpg"
+        },
+        {
+            "name": {
+                "en": "Corona",
+                "mk": "Corona"
+            },
+            "price": {
+                "en": "150 den",
+                "mk": "150 ден"
+            },
+            "img": "images/corona.jpg"
+        }
+    ],
+    "alcohol": [
+        {
+            "name": {
+                "en": "Sax Gin 0.04l",
+                "mk": "Sax Gin 0.04л"
+            },
+            "price": {
+                "en": "100 den",
+                "mk": "100 ден"
+            },
+            "img": "images/sax.jpg"
+        },
+        {
+            "name": {
+                "en": "Sax Pink Gin 0.04l",
+                "mk": "Sax Pink Gin 0.04л"
+            },
+            "price": {
+                "en": "100 den",
+                "mk": "100 ден"
+            },
+            "img": "images/saxp.jpg"
+        },
+        {
+            "name": {
+                "en": "Bombay Gin 0.04l",
+                "mk": "Bombay Gin 0.04л"
+            },
+            "price": {
+                "en": "120 den",
+                "mk": "120 ден"
+            },
+            "img": "images/bombay.jpg"
+        },
+        {
+            "name": {
+                "en": "Beefeater Gin 0.04l",
+                "mk": "Beefeater Gin 0.04л"
+            },
+            "price": {
+                "en": "120 den",
+                "mk": "120 ден"
+            },
+            "img": "images/beef.png"
+        },
+        {
+            "name": {
+                "en": "Smirnoff Vodka 0.04l",
+                "mk": "Smirnoff Vodka 0.04л"
+            },
+            "price": {
+                "en": "110 den",
+                "mk": "110 ден"
+            },
+            "img": "images/smirnof.jpg"
+        },
+        {
+            "name": {
+                "en": "Absolut Vodka 0.04l",
+                "mk": "Absolut Vodka 0.04л"
+            },
+            "price": {
+                "en": "110 den",
+                "mk": "110 ден"
+            },
+            "img": "images/absolut.jpg"
+        },
+        {
+            "name": {
+                "en": "Pelinkovac 0.04l",
+                "mk": "Pelinkovac 0.04л"
+            },
+            "price": {
+                "en": "100 den",
+                "mk": "100 ден"
+            },
+            "img": "images/pel.jpg"
+        },
+        {
+            "name": {
+                "en": "Rum Badel 0.04l",
+                "mk": "Rum Badel 0.04л"
+            },
+            "price": {
+                "en": "100 den",
+                "mk": "100 ден"
+            },
+            "img": "images/rum.jpg"
+        },
+        {
+            "name": {
+                "en": "Jagermeister 0.04l",
+                "mk": "Jagermeister 0.04л"
+            },
+            "price": {
+                "en": "130 den",
+                "mk": "130 ден"
+            },
+            "img": "images/jeger.jpg"
+        },
+        {
+            "name": {
+                "en": "Jameson Irish Whiskey 0.04l",
+                "mk": "Jameson Irish Whiskey 0.04л"
+            },
+            "price": {
+                "en": "160 den",
+                "mk": "160 ден"
+            },
+            "img": "images/jameson.jpg"
+        },
+        {
+            "name": {
+                "en": "Jameson Black Barrel 0.04l",
+                "mk": "Jameson Black Barrel 0.04л"
+            },
+            "price": {
+                "en": "200 den",
+                "mk": "200 ден"
+            },
+            "img": "images/jamesonblack.jpg"
+        },
+        {
+            "name": {
+                "en": "Chivas Regal 0.04l",
+                "mk": "Chivas Regal 0.04л"
+            },
+            "price": {
+                "en": "200 den",
+                "mk": "200 ден"
+            },
+            "img": "images/chivas.jpg"
+        },
+        {
+            "name": {
+                "en": "Gentleman Jack Whiskey 0.04l",
+                "mk": "Gentleman Jack Whiskey 0.04л"
+            },
+            "price": {
+                "en": "210 den",
+                "mk": "210 ден"
+            },
+            "img": "images/gjack.jpg"
+        },
+        {
+            "name": {
+                "en": "Johnnie Walker Black Label 0.04l",
+                "mk": "Johnnie Walker Black Label 0.04л"
+            },
+            "price": {
+                "en": "200 den",
+                "mk": "200 ден"
+            },
+            "img": "images/jw.jpg"
+        },
+        {
+            "name": {
+                "en": "Tres Sombreros Tequila 0.04l",
+                "mk": "Tres Sombreros Tequila 0.04л"
+            },
+            "price": {
+                "en": "100 den",
+                "mk": "100 ден"
+            },
+            "img": "images/tekila.jpg"
+        },
+        {
+            "name": {
+                "en": "Tikves Lozova Rakija Zolta 0.05l",
+                "mk": "Тиквеш Лозова Ракија Жолта 0.05л"
+            },
+            "price": {
+                "en": "80 den",
+                "mk": "80 ден"
+            },
+            "img": "images/rakija.jpg"
+        },
+        {
+            "name": {
+                "en": "Aperol Spritz",
+                "mk": "Aperol Spritz"
+            },
+            "price": {
+                "en": "140 den",
+                "mk": "140 ден"
+            },
+            "img": "images/aperol.jpg"
+        }
+    ]
+}

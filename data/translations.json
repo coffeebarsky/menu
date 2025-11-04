@@ -1,0 +1,94 @@
+{
+  "en": {
+    "mainTextTop": "A little magic in every cup",
+    "descText": "Coffee and drinks for every moment",
+    "startBtn": "Explore the menu →",
+    "langBtn": "MK",
+    "categoriesPageTitle": "Drink Categories",
+    "search": "Search...",
+    "categories": {
+      "water": {
+        "title": "Water",
+        "desc": "Still & sparkling water"
+      },
+      "hotDrinks": {
+        "title": "Hot Drinks",
+        "desc": "Coffee, tea, and more"
+      },
+      "coldDrinks": {
+        "title": "Cold Drinks",
+        "desc": "Iced coffees"
+      },
+      "nonAlcoholic": {
+        "title": "Non-Alcoholic",
+        "desc": "Juices & soft drinks"
+      },
+      "beer": {
+        "title": "Beer",
+        "desc": "Classic & craft beers"
+      },
+      "alcohol": {
+        "title": "Alcohol",
+        "desc": "Cocktails, liquors & spirits"
+      }
+    },
+    "categoriesCards": {
+      "water": "Water",
+      "hotDrinks": "Hot Drinks",
+      "coldDrinks": "Cold Drinks",
+      "nonAlcoholic": "Non-Alcoholic",
+      "beer": "Beer",
+      "alcohol": "Alcohol"
+    },
+    "footer": {
+      "address": "Vancho Prke, Shtip",
+      "mapLink": "View on map"
+    }
+  },
+  "mk": {
+    "mainTextTop": "Малку магија во секоја шолја",
+    "descText": "Кафе и пијалоци за секој момент",
+    "startBtn": "Истражи мени →",
+    "langBtn": "EN",
+    "categoriesPageTitle": "Пијалоци",
+    "search": "Пребарај...",
+    "categoriesCards": {
+      "water": "Вода",
+      "hotDrinks": "Топли пијалоци",
+      "coldDrinks": "Ладни пијалоци",
+      "nonAlcoholic": "Безалкохолни",
+      "beer": "Пиво",
+      "alcohol": "Алкохол"
+    },
+    "categories": {
+      "water": {
+        "title": "Вода",
+        "desc": "Негазирана и газирана вода"
+      },
+      "hotDrinks": {
+        "title": "Топли пијалоци",
+        "desc": "Кафе, чај и повеќе"
+      },
+      "coldDrinks": {
+        "title": "Ладни пијалоци",
+        "desc": "Ладно кафе и лате"
+      },
+      "nonAlcoholic": {
+        "title": "Безалкохолни",
+        "desc": "Сокови и безалкохолни пијалоци"
+      },
+      "beer": {
+        "title": "Пиво",
+        "desc": "Класични пива"
+      },
+      "alcohol": {
+        "title": "Алкохол",
+        "desc": "Жестоки пијалоци"
+      }
+    },
+    "footer": {
+      "address": "Ванчо Прке, Штип",
+      "mapLink": "Погледни на мапа"
+    }
+  }
+}
